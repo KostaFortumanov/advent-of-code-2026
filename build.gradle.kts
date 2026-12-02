@@ -15,6 +15,12 @@ dependencies {
 
 kotlin {
     jvmToolchain(25)
+
+    compilerOptions {
+        freeCompilerArgs.addAll(
+            "-Xname-based-destructuring=complete",
+        )
+    }
 }
 
 tasks.test {

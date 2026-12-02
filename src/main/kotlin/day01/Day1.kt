@@ -18,4 +18,4 @@ private fun productOfFirstThree(ids: List<Int>, order: Comparator<Map.Entry<Int,
     .groupingBy { it }.eachCount()
     .entries.sortedWith(order)
     .take(3)
-    .fold(1) { acc, (id, _) -> acc * id }
+    .fold(1) { acc, [id, _] -> acc * id }
